@@ -1,6 +1,6 @@
 [SwitchyOmega Conditions]
 ; Require: SwitchyOmega >= 2.3.2
-; Update Date: 2026-11-23
+; Update Date: 2026-12-09
 ; Author: Pluwen (Original), ZXfkSIE
 ; Usage: https://github.com/FelisCatus/SwitchyOmega/wiki/RuleListUsage
 
@@ -636,6 +636,7 @@
 *.naixue.com
 *.narwal.com
 *.narwaltech.com
+*.net-swift.com
 *.netease.com
 *.netease.im
 *.newsmth.net
