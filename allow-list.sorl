@@ -1,6 +1,6 @@
 [SwitchyOmega Conditions]
 ; Require: SwitchyOmega >= 2.3.2
-; Update Date: 2026-12-09
+; Update Date: 2026-12-15
 ; Author: Pluwen (Original), ZXfkSIE
 ; Usage: https://github.com/FelisCatus/SwitchyOmega/wiki/RuleListUsage
 
@@ -878,26 +878,17 @@
 *.wechat.com
 *.weibo.com
 *.weibocdn.com
-*.weico.cc
 *.weidian.com
-*.weidown.com
-*.weidunewtab.com
-*.weiosx.com
 *.weixinbridge.com
 *.weiyun.com
 *.westlakemuseum.com
-*.whatismyip.com
 *.wht.im
-*.wiley.com
-*.windows.com
 *.windowsupdate.com
-*.wisenjoy.com
 *.wjx.top
-*.wodemo.com
 *.wolai.com
+*.womenofchina.com
 *.woozooo.com
 *.woshipm.com
-*.wps.com
 *.wscdns.com
 *.wxb.com
 *.wyzxwk.com
