@@ -1,6 +1,6 @@
 [SwitchyOmega Conditions]
 ; Require: SwitchyOmega >= 2.3.2
-; Update Date: 2026-12-15
+; Update Date: 2026-12-25
 ; Author: Pluwen (Original), ZXfkSIE
 ; Usage: https://github.com/FelisCatus/SwitchyOmega/wiki/RuleListUsage
 
@@ -783,6 +783,7 @@
 *.sui.com
 *.suning.com
 *.supermap.com
+*.sxosi.com
 *.szhgh.com
 *.szhk.com
 *.sznews.com
