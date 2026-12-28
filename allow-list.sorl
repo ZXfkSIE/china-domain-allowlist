@@ -1,6 +1,6 @@
 [SwitchyOmega Conditions]
 ; Require: SwitchyOmega >= 2.3.2
-; Update Date: 2026-12-25
+; Update Date: 2026-12-28
 ; Author: Pluwen (Original), ZXfkSIE
 ; Usage: https://github.com/FelisCatus/SwitchyOmega/wiki/RuleListUsage
 
@@ -88,6 +88,7 @@
 *.91q.com
 *.91118.com
 *.99.com
+*.99uri.com
 *.a9vg.com
 *.aaplimg.com
 *.abchina.com
@@ -191,8 +192,11 @@
 *.boe.com
 *.bootcss.com
 *.bytecdntp.com
+*.bytedance.com
 *.byteeffecttos.com
 *.byteimg.com
+*.bytescm.com
+*.bytetcc.com
 *.bytetos.com
 *.ca001.com
 *.cachemoment.com
@@ -417,6 +421,7 @@
 *.iaxure.com
 *.ibruce.info
 *.ibucm.com
+*.ibytedapm.com
 *.icetorrent.org
 *.iciba.com
 *.icloud-content.com
@@ -859,6 +864,7 @@
 *.videojj.com
 *.vip.com
 *.vivo.com
+*.vzuu.com
 *.vmall.com
 *.vobao.com
 *.volcengine.com
@@ -938,6 +944,8 @@
 *.yesky.com
 *.yeston.net
 *.yhd.com
+*.yi2.net
+*.yhgfb-cn-static.com
 *.yiche.com
 *.yinxiang.com
 *.yinyuetai.com
